@@ -1,0 +1,11 @@
+
+crash.*.log
+crash.log
+lab1-check.txt
+*_override.tf
+override.tf
+.terraform/
+*.tfplan
+tfplan
+*.tfstate
+*.tfstate.*
